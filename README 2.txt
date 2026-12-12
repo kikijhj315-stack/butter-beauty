@@ -1,0 +1,1 @@
+GitHub Pages: upload all files to repository root, Settings > Pages > Deploy from branch > main / root. Open HTTPS URL in Safari, Share > Add to Home Screen. Automatic face detection needs internet; manual mode works offline after installation. Camera is still photo capture, not live beauty preview.
